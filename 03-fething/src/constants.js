@@ -1,0 +1,1 @@
+export const CAT_FACT = 'https://catfact.ninja/fact'
