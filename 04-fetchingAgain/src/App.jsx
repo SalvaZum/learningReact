@@ -24,6 +24,8 @@ function App() {
   const handleSubmit = (e)=>{
     e.preventDefault();
     const newName = inputName.toLocaleLowerCase().trim()
+    if (!newName) return
+
     const newUrl = POKEMON_API+'/'+newName
     setUrl(newUrl)
   }
@@ -33,7 +35,10 @@ function App() {
     console.log(url)
     fetch(url)
       .then(res => {
-        if (!res.ok) throw new Error('Error al cargar pokemon')
+        if (!res.ok) {
+          alert('Pokemon no encontrado')
+          throw new Error('Error al cargar pokemon')
+        }
         return res.json()
       })
       .then(data =>{
