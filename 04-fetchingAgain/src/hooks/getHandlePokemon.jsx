@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react"
+import { getPokemon } from "../logic/getPokemon.js"
 
 export function useHandlePokemon({ url }){
   const [pokemonName, setPokemonName] = useState('')
@@ -7,20 +8,13 @@ export function useHandlePokemon({ url }){
 
   // obtenemos la info de un pokemon aleatorio
   useEffect(()=>{
-    fetch(url)
-      .then(res => {
-        if (!res.ok) {
-          alert('Pokemon no encontrado')
-          throw new Error('Error al cargar pokemon')
-        }
-        return res.json()
-      })
-      .then(data =>{
+    getPokemon({ url })
+      .then(data=>{
         setPokemonName(data.name) 
         setPokemonImg(data.sprites.other.home.front_shiny)
         setUrlSpecie(data.species.url)
       })
-      .catch(err => console.error(err))
+
   }, [url])
 
   return { pokemonName, pokemonImg, urlSpecie }

@@ -4,7 +4,7 @@ import { InfoPokemon } from './components/InfoPokemon.jsx'
 import { FIRST_POKEMON_API } from './constants.js'
 import { useSubmitForm } from './hooks/getSubmitForm.jsx'
 import { useHandlePokemon } from './hooks/getHandlePokemon.jsx'
-import { useHandleImg } from './hooks/getHandleImg.jsx'
+import { useHandleSpecie } from './hooks/getHandleSpecie.jsx'
 import './App.css'
 
 function App() {
@@ -16,7 +16,7 @@ function App() {
   // Custom hooks
   const { handleSubmit, handleInputName } = useSubmitForm({ handleSetUrl })
   const { pokemonName, pokemonImg, urlSpecie } = useHandlePokemon({ url })
-  const { habitat } = useHandleImg({ urlSpecie })
+  const { habitat } = useHandleSpecie({ urlSpecie })
 
   return (
     <>
