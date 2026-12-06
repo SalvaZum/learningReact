@@ -14,4 +14,4 @@ export const InfoPokemon = ({pokemonName, pokemonImg, habitat})=>{
             </div>
         </>
     )
-}
+} 
