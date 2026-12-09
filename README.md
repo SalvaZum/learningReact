@@ -23,6 +23,7 @@ Pequeños proyectos para aprender React, desarrollados paso a paso. Cada carpeta
 | `03-fething` | Fetching de datos | Llamadas a APIs, manejo de estados de carga y error, separación de llamadas a la API |
 | `04-fetchingAgain` | Fetching (repaso) | Repaso de consumo de APIs con una estructura más organizada |
 | `05-movileSearcher` | Buscador de películas | Búsqueda con un input controlado, consumo de API y render de listas |
+| `06-e-commerce` | E-commerce | Crear y manejar contextos (`createContext` y `useContext`), separar logica con `useReducer`, crear Id's con `useId` |
 
 > Los proyectos `02` y `03` surgieron como resolución de una prueba técnica de React Junior.
 
@@ -74,6 +75,7 @@ learningReact/
 ├── 03-fething/            # Fetching de datos
 ├── 04-fetchingAgain/      # Repaso de fetching
 ├── 05-movileSearcher/     # Buscador de películas
+├── 06-e-commerce/     # E-commerce
 ├── .gitignore
 ├── package.json
 ├── package-lock.json
@@ -85,9 +87,18 @@ learningReact/
 - Estado con `useState`
 - Efectos secundarios con `useEffect`
 - Referencias con `useRef`
+- Generar id's con `useId`
+- Crear y manejar contextos con `createContext` y `useContext`
+- Manejar logica con `useReducer`
+
+### Repaso de JavaScript
+
 - Consumo de APIs con `fetch`
-- Manejo de estados de carga, error y datos
-- Organización del código: separación de lógica y llamadas a la API
+- Manejo de formularios
+- Filtrado de datos
+
+### Extras
+
 - Estilos con Tailwind CSS
 
 ## Contribuciones
