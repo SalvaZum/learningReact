@@ -1,0 +1,15 @@
+main, td{
+    text-align: center;
+}
+header {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+.zebra:nth-child(2n) {
+    background-color: #ccc;
+}
+.zebra:nth-child(2n+1) {
+    background-color: #bbb;
+}
