@@ -1,0 +1,332 @@
+[
+  {
+    "id": 1,
+    "question": "¿Qué es React?",
+    "options": [
+      "Un lenguaje de programación para la web",
+      "Una base de datos para aplicaciones web",
+      "Una biblioteca de JavaScript para crear interfaces",
+      "Un servidor para alojar páginas web"
+    ],
+    "idCorrectAnswer": 2
+  },
+  {
+    "id": 2,
+    "question": "¿Qué es JSX?",
+    "options": [
+      "Una extensión de sintaxis que permite escribir marcado en JavaScript",
+      "Un motor de plantillas que se ejecuta solamente en el servidor",
+      "Una versión reducida de HTML que reemplaza a JavaScript",
+      "Un formato de archivos para guardar los estilos de la aplicación"
+    ],
+    "idCorrectAnswer": 0
+  },
+  {
+    "id": 3,
+    "question": "¿Cómo se asigna una clase CSS a un elemento en JSX?",
+    "options": [
+      "Con el atributo class=\"...\"",
+      "Con el atributo cssClass=\"...\"",
+      "Con el atributo styleName=\"...\"",
+      "Con el atributo className=\"...\""
+    ],
+    "idCorrectAnswer": 3
+  },
+  {
+    "id": 4,
+    "question": "¿Cómo debe empezar el nombre de un componente propio en React?",
+    "options": [
+      "Con un guion bajo",
+      "Con una letra mayúscula",
+      "Con una letra minúscula",
+      "Con el prefijo react"
+    ],
+    "idCorrectAnswer": 1
+  },
+  {
+    "id": 5,
+    "question": "¿Qué se usa para insertar una expresión de JavaScript dentro de JSX?",
+    "options": [
+      "Llaves simples: { }",
+      "Paréntesis: ( )",
+      "Corchetes: [ ]",
+      "Signos de porcentaje: % %"
+    ],
+    "idCorrectAnswer": 0
+  },
+  {
+    "id": 6,
+    "question": "¿Qué son las props?",
+    "options": [
+      "Variables globales que comparten todos los componentes",
+      "Funciones internas que actualizan el DOM",
+      "Datos que un componente recibe de su padre",
+      "Estilos que se aplican a un componente"
+    ],
+    "idCorrectAnswer": 2
+  },
+  {
+    "id": 7,
+    "question": "¿Puede un componente modificar las props que recibe?",
+    "options": [
+      "Sí, siempre que las props sean objetos",
+      "No, las props son de solo lectura",
+      "Sí, asignándoles un valor nuevo",
+      "No, salvo que se use useEffect"
+    ],
+    "idCorrectAnswer": 1
+  },
+  {
+    "id": 8,
+    "question": "¿Qué devuelve useState?",
+    "options": [
+      "Un objeto con el valor anterior y el valor nuevo",
+      "Únicamente el valor actual del estado",
+      "Una promesa que se resuelve con el estado",
+      "Un array con el estado actual y una función para actualizarlo"
+    ],
+    "idCorrectAnswer": 3
+  },
+  {
+    "id": 9,
+    "question": "¿Qué ocurre cuando se actualiza el estado con un valor distinto?",
+    "options": [
+      "React recarga la página completa",
+      "React borra las props del componente",
+      "React vuelve a renderizar el componente",
+      "React desmonta el componente padre"
+    ],
+    "idCorrectAnswer": 2
+  },
+  {
+    "id": 10,
+    "question": "¿Cuál es la forma idCorrectAnswer de manejar un clic en un botón?",
+    "options": [
+      "<button onClick={guardar}>",
+      "<button onclick={guardar}>",
+      "<button onClick={guardar()}>",
+      "<button onClick=\"guardar()\">"
+    ],
+    "idCorrectAnswer": 0
+  },
+  {
+    "id": 11,
+    "question": "¿Para qué sirve la prop key al renderizar una lista?",
+    "options": [
+      "Para ordenar los elementos alfabéticamente",
+      "Para aplicar un estilo distinto a cada elemento",
+      "Para encriptar los datos de cada elemento",
+      "Para que React identifique cada elemento entre renders"
+    ],
+    "idCorrectAnswer": 3
+  },
+  {
+    "id": 12,
+    "question": "¿Cuál es la mejor key para una lista cuyos elementos pueden reordenarse?",
+    "options": [
+      "El índice del array",
+      "Un id único y estable de cada dato",
+      "Un número generado con Math.random()",
+      "La fecha y hora de cada render"
+    ],
+    "idCorrectAnswer": 1
+  },
+  {
+    "id": 13,
+    "question": "¿Qué método de array se usa habitualmente para renderizar una lista en JSX?",
+    "options": [
+      "forEach()",
+      "push()",
+      "map()",
+      "splice()"
+    ],
+    "idCorrectAnswer": 2
+  },
+  {
+    "id": 14,
+    "question": "¿Para qué sirve un Fragment (<>...</>)?",
+    "options": [
+      "Para agrupar elementos sin agregar un nodo extra al DOM",
+      "Para dividir el código en varios archivos más chicos",
+      "Para ocultar elementos sin quitarlos del DOM",
+      "Para cargar un componente recién cuando se necesita"
+    ],
+    "idCorrectAnswer": 0
+  },
+  {
+    "id": 15,
+    "question": "¿Qué muestra {logueado && <Panel />} si logueado es false?",
+    "options": [
+      "El texto false",
+      "Nada",
+      "El componente Panel vacío",
+      "Un error en pantalla"
+    ],
+    "idCorrectAnswer": 1
+  },
+  {
+    "id": 16,
+    "question": "¿Para qué se usa principalmente useEffect?",
+    "options": [
+      "Para declarar el estado inicial de un componente",
+      "Para definir los estilos de un componente",
+      "Para crear rutas dentro de la aplicación",
+      "Para sincronizar un componente con un sistema externo"
+    ],
+    "idCorrectAnswer": 3
+  },
+  {
+    "id": 17,
+    "question": "¿Cuándo se ejecuta en producción un useEffect con un array de dependencias vacío ([])?",
+    "options": [
+      "Después de cada render del componente",
+      "Solo cuando cambian las props",
+      "Una vez, después de montarse el componente",
+      "Nunca, porque no tiene dependencias"
+    ],
+    "idCorrectAnswer": 2
+  },
+  {
+    "id": 18,
+    "question": "¿Para qué sirve la función que puede devolver un useEffect?",
+    "options": [
+      "Para limpiar el efecto, por ejemplo un intervalo o una suscripción",
+      "Para guardar el resultado del efecto en el estado del componente",
+      "Para indicar qué contenido debe mostrar el componente",
+      "Para volver a ejecutar el efecto de forma manual"
+    ],
+    "idCorrectAnswer": 0
+  },
+  {
+    "id": 19,
+    "question": "¿Cuál de estas es una regla de los Hooks?",
+    "options": [
+      "Llamarlos únicamente dentro de condicionales",
+      "Llamarlos siempre en el nivel superior del componente",
+      "Usar como máximo tres por componente",
+      "Declararlos siempre fuera del componente"
+    ],
+    "idCorrectAnswer": 1
+  },
+  {
+    "id": 20,
+    "question": "Si contador vale 0, ¿cuánto vale después de un clic que ejecuta setContador(contador + 1) tres veces seguidas?",
+    "options": [
+      "3",
+      "0",
+      "2",
+      "1"
+    ],
+    "idCorrectAnswer": 3
+  },
+  {
+    "id": 21,
+    "question": "¿Cuál es la forma idCorrectAnswer de agregar un elemento a un array guardado en el estado?",
+    "options": [
+      "setItems([...items, nuevo])",
+      "items.push(nuevo)",
+      "setItems(items.push(nuevo))",
+      "items = [...items, nuevo]"
+    ],
+    "idCorrectAnswer": 0
+  },
+  {
+    "id": 22,
+    "question": "¿Qué es un input controlado?",
+    "options": [
+      "Un input que solo acepta números",
+      "Un input que está deshabilitado",
+      "Un input cuyo valor lo define el estado de React",
+      "Un input cuyo valor lo guarda solamente el DOM"
+    ],
+    "idCorrectAnswer": 2
+  },
+  {
+    "id": 23,
+    "question": "¿Qué pasa al modificar ref.current de un useRef?",
+    "options": [
+      "El componente se renderiza otra vez",
+      "El valor cambia sin provocar un nuevo render",
+      "El valor se pierde en el siguiente render",
+      "React muestra un error de solo lectura"
+    ],
+    "idCorrectAnswer": 1
+  },
+  {
+    "id": 24,
+    "question": "¿Qué problema ayuda a resolver Context?",
+    "options": [
+      "La carga lenta de las imágenes",
+      "La falta de tipos en JavaScript",
+      "La conexión directa con la base de datos",
+      "Pasar props por muchos niveles de componentes"
+    ],
+    "idCorrectAnswer": 3
+  },
+  {
+    "id": 25,
+    "question": "Dos componentes hermanos necesitan compartir un estado. ¿Qué conviene hacer?",
+    "options": [
+      "Mover el estado a su ancestro común más cercano",
+      "Duplicar el estado en cada uno de los hermanos",
+      "Guardar el estado en una variable CSS",
+      "Unir los dos hermanos con la misma key"
+    ],
+    "idCorrectAnswer": 0
+  },
+  {
+    "id": 26,
+    "question": "¿Qué hace useMemo?",
+    "options": [
+      "Guarda datos en el navegador de forma permanente",
+      "Recuerda la posición del scroll de la página",
+      "Memoriza el resultado de un cálculo entre renders",
+      "Evita que el componente se desmonte"
+    ],
+    "idCorrectAnswer": 2
+  },
+  {
+    "id": 27,
+    "question": "¿Qué memoriza useCallback?",
+    "options": [
+      "El resultado de llamar a una función",
+      "La definición de una función",
+      "La respuesta de una petición a una API",
+      "El HTML generado por un componente"
+    ],
+    "idCorrectAnswer": 1
+  },
+  {
+    "id": 28,
+    "question": "¿Cuándo conviene usar useReducer en lugar de useState?",
+    "options": [
+      "Cuando el componente no tiene ningún estado",
+      "Cuando se quiere reducir el tamaño de las imágenes",
+      "Cuando el estado es un único valor booleano",
+      "Cuando la lógica para actualizar el estado es compleja"
+    ],
+    "idCorrectAnswer": 3
+  },
+  {
+    "id": 29,
+    "question": "¿Qué permite hacer React.lazy junto con Suspense?",
+    "options": [
+      "Cargar un componente cuando se necesita y mostrar algo mientras tanto",
+      "Demorar todos los eventos de clic hasta que termine la carga de datos",
+      "Pausar las animaciones de los componentes que no están en pantalla",
+      "Guardar los componentes en el navegador para usarlos sin conexión"
+    ],
+    "idCorrectAnswer": 0
+  },
+  {
+    "id": 30,
+    "question": "¿Qué debe cumplir una función para ser un Hook personalizado?",
+    "options": [
+      "Devolver siempre un componente",
+      "Estar escrita dentro de una clase",
+      "Tener un nombre que empiece con use",
+      "Registrarse en la configuración de React"
+    ],
+    "idCorrectAnswer": 2
+  }
+]
