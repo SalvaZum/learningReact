@@ -1,8 +1,9 @@
 import { create } from "zustand";
+import { persist } from "zustand/middleware"
 import { fetchQuestions } from "../services/fetchQuestions";
 import type { State } from "../types";
 
-export const useQuestionsStore = create<State>((set, get)=>({
+export const useQuestionsStore = create<State>()(persist((set, get)=>({
   questions: [],
   currentQuestion: 0,
 
@@ -42,4 +43,6 @@ export const useQuestionsStore = create<State>((set, get)=>({
   reset: () => {
     set({ questions: [], currentQuestion: 0 })
   }
+}), {
+  name: 'questions'
 }))
