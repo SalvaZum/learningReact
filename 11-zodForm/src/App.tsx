@@ -1,4 +1,4 @@
-import { useForm, useWatch, type FieldError, type FieldErrors } from 'react-hook-form'
+import { useFieldArray, useForm, useWatch, type FieldError, type FieldErrors } from 'react-hook-form'
 import { zodResolver } from '@hookform/resolvers/zod'
 import './App.css'
 import { useState } from 'react'
@@ -14,15 +14,17 @@ function getFieldError( errors: FieldErrors<FormTypes>, path: string ): FieldErr
 }
 
 function App() {
+  const [formData, setFormData] = useState<FormTypes | null>(null)
+
   const { register, handleSubmit, formState: { errors }, control, setValue } = useForm<FormTypes>({ 
     defaultValues: defaultFormValues,
     resolver: zodResolver(FormSchema) 
   })
-  
-  const [formData, setFormData] = useState<FormTypes | null>(null)
+  const { fields, append, remove } = useFieldArray({ control, name: 'languages' })
   
   const education = useWatch({control, name: 'education'})
   const hasWorkExperience = useWatch({control, name: 'hasWorkExperience'})
+  const knowsOtherLanguages = useWatch({control, name: 'knowsOtherLanguages'})
   
   const selectOption = (value: "noEducation" | "highSchool" | "university") => {
     setValue('education', value, { shouldValidate: true, shouldDirty: true })
@@ -31,6 +33,7 @@ function App() {
   const companyError = getFieldError(errors, 'companyName')
   const schoolError = getFieldError(errors, 'schoolName')
   const universityError = getFieldError(errors, 'universityName')
+  const languagesError = getFieldError(errors, 'languages')
 
   const onSubmit = (data: FormTypes) => {
     setFormData(data)
@@ -112,6 +115,24 @@ function App() {
                 <p className="text-xs text-red-600">{errors.education.message}</p>
               )}
             </fieldset>
+
+            <FieldForm type="checkbox" input="knowsOtherLanguages" label='Idiomas' register={register} />
+            {errors?.knowsOtherLanguages?.message && <span className="text-red-500 text-sm">{errors.knowsOtherLanguages .message}</span>}
+
+            {knowsOtherLanguages && (
+              <>
+               {fields.map((field, index)=>(
+                <div>
+                  <label htmlFor={`language.${index}`}>Nombre del idioma:</label>
+                  <input {...register(`languages.${index}.name`)} type="text" id={`language.${index}`} />
+                  {languagesError?.message && <span className="text-red-500 text-sm">{languagesError.message}</span>}
+
+                  <button disabled={fields.length === 1} type="button" onClick={()=>remove(index)}>Delete</button>
+                </div>
+               ))}
+               <button type="button" onClick={()=>append({ name:'' })} >Agregar idioma</button>
+              </>
+            )}
 
             <FieldForm type="checkbox" input="terms" label="Terminos y condiciones" register={register} />
             {errors?.terms?.message && <span className="text-red-500 text-sm">{errors.terms.message}</span>}

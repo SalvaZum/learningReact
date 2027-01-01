@@ -24,6 +24,20 @@ export const educationSchema = z.discriminatedUnion('education', [
   }),
 ])
 
+export const languagesSchema = z.discriminatedUnion('knowsOtherLanguages', [
+  z.object({
+    knowsOtherLanguages: z.literal(true),
+    languages: z.array(
+      z.object({
+        name: z.string().min(3, { message: 'Mini 3 caracteres' })
+      })
+    )
+  }),
+  z.object({
+    knowsOtherLanguages: z.literal(false)
+  })
+])
+
 export const FormSchema = z.object({
   fullName: z.string().trim().min(5, { message: 'El nombre completo debe tener al menos 5 caracteres' }),
   email: z.email(),
@@ -33,6 +47,7 @@ export const FormSchema = z.object({
 })
   .and(hasWorkExperienceSchema)
   .and(educationSchema)
+  .and(languagesSchema)
   .refine(data => data.password === data.confirmPassword, { message: 'Las contraseñas no coinciden', path: ['confirmPassword'] })
 
 export type FormTypes = z.infer<typeof FormSchema>
@@ -40,5 +55,6 @@ export type FormTypes = z.infer<typeof FormSchema>
 export const defaultFormValues: Partial<FormTypes> = {
   hasWorkExperience: false,
   education: 'noEducation',
+  knowsOtherLanguages: false,
   terms: false,
 }
