@@ -3,7 +3,7 @@ import type { FormTypes } from "./formSchemas"
 
 interface PropsFieldForm{ 
   type: string,
-  input: keyof FormTypes, 
+  input: keyof FormTypes | 'companyName' | 'schoolName' | 'universityName', 
   label: string,
   register: UseFormRegister<FormTypes> 
 }
