@@ -1,5 +1,5 @@
 import type { UseFormRegister } from "react-hook-form"
-import type { FormTypes } from "./App"
+import type { FormTypes } from "./formSchemas"
 
 interface PropsFieldForm{ 
   type: string,
